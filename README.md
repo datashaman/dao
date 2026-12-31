@@ -13,7 +13,7 @@ There is no interface yet. The work so far is the schema, the Eloquent models, a
 
 ## Setup
 
-Requires PHP 8.2 or newer, Composer and MySQL.
+Requires PHP 8.3 or newer, Composer and MySQL.
 
 ```sh
 composer install
